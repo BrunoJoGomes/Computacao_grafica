@@ -1,0 +1,15 @@
+﻿  Camera.cpp
+  Mesh.cpp
+  Shader.cpp
+  Source.cpp
+C:\Projeto\Projeto_comp_grafica\Projeto_comp_grafica\Source.cpp(83,15): warning C4244: 'inicializando': conversão de 'double' para 'GLfloat', possível perda de dados
+  Texture.cpp
+  Window.cpp
+C:\Projeto\Projeto_comp_grafica\Projeto_comp_grafica\Window.cpp(117,22): warning C4244: '=': conversão de 'double' para 'GLfloat', possível perda de dados
+C:\Projeto\Projeto_comp_grafica\Projeto_comp_grafica\Window.cpp(118,22): warning C4244: '=': conversão de 'double' para 'GLfloat', possível perda de dados
+C:\Projeto\Projeto_comp_grafica\Projeto_comp_grafica\Window.cpp(122,28): warning C4244: '=': conversão de 'double' para 'GLfloat', possível perda de dados
+C:\Projeto\Projeto_comp_grafica\Projeto_comp_grafica\Window.cpp(123,40): warning C4244: '=': conversão de 'double' para 'GLfloat', possível perda de dados
+C:\Projeto\Projeto_comp_grafica\Projeto_comp_grafica\Window.cpp(125,21): warning C4244: '=': conversão de 'double' para 'GLfloat', possível perda de dados
+C:\Projeto\Projeto_comp_grafica\Projeto_comp_grafica\Window.cpp(126,21): warning C4244: '=': conversão de 'double' para 'GLfloat', possível perda de dados
+  Gerando Código...
+  Projeto_comp_grafica.vcxproj -> C:\Projeto\Projeto_comp_grafica\Debug\Projeto_comp_grafica.exe
